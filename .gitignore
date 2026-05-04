@@ -1,0 +1,32 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Jupyter (si usas notebooks)
+.ipynb_checkpoints/
+
+# Archivos de configuración local
+.env
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+*.tmp
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
